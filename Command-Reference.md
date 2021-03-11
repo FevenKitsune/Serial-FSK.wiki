@@ -9,7 +9,7 @@
 | receive | recv | [no arguments] | Waits for an incoming message and prints it to console. Currently not working. |
 | repeat | rept | [number of times to repeat, int] [milliseconds between repeats, int] [message to send, String] | Identical to the send command, but allows you to repeat a message with an interval. Useful for testing. |
 | receivebandwidth | rxbw | [receive bandwidth in KHz, float] | Sets FSK receiver bandwidth. Adjust to the frequency deviation of a transmitting radio. |
-| setcrc | scrc | [0 for off/1 for on, int->bool] | Enable or disable the 16-bit CRC block at the end of an FSK frame. |
+| setcrc | scrc | [0 for off/1 for on, int→bool] | Enable or disable the 16-bit CRC block at the end of an FSK frame. |
 | send | send | [message to send, String] | Transmit a message using the parameters set. |
 | transmissionpower | txpw | [power in dBm, int] | Adjust the output power of the transmitter. |
 
