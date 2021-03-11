@@ -1,3 +1,4 @@
+# Commands:
 | Command (Long) | Cmd (Shorthand) | Arguments | Command Description |
 |-|-|-|-|
 | bitrate | bitr | [bitrate in kbps, float] | Set the transmission bitrate in kbps. Higher values require a higher frequency deviation. |
@@ -11,3 +12,10 @@
 | setcrc | scrc | [0 for off/1 for on, int->bool] | Enable or disable the 16-bit CRC block at the end of an FSK frame. |
 | send | send | [message to send, String] | Transmit a message using the parameters set. |
 | transmissionpower | txpw | [power in dBm, int] | Adjust the output power of the transmitter. |
+
+# Types used in this reference guide:
+| Type | Description | Example |
+|-|-|-|
+| int | A whole number. | 0, 1, 2, ... |
+| float | A number with a decimal. | 4.23, 3.14, ... |
+| String | Plain text. | Hello, world! |
